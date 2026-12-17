@@ -36,7 +36,7 @@ Interactive dashboard showing:
 - Low stock items
 
 **Screenshots:**  
-![Power BI Dashboard](powerbi%20dashboard.png)
+<image-card alt="Power BI Dashboard" src="power-bi/powerbi%20dashboard.png" ></image-card>
 
 ---
 
