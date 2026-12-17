@@ -16,7 +16,7 @@ This portfolio demonstrates practical data analysis skills using **Excel**, **SQ
 - Monthly trend analysis
 - Low stock identification
 
-**File:** [Inventory_Analysis_Excel.xlsx](Inventory_Analysis_Excel.xlsx)
+**File:** [Inventory_Analysis_Excel.xlsx](excel/Inventory_Analysis_Excel.xlsx)
 
 ### 2. SQL – Inventory Analysis Queries
 Analytical SQL queries covering:
